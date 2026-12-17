@@ -1,35 +1,27 @@
-
+```java
 package vvce.second_IA;
 
-import junit.framework.Test;
-import junit.framework.TestCase;
-import junit.framework.TestSuite;
+import org.junit.jupiter.api.Test;
+import static org.junit.jupiter.api.Assertions.*;
 
-public class AppTest extends TestCase {
+public class AppTest {
 
-    private App obj;
-
-    public AppTest(String testName) {
-        super(testName);
-        obj = new App();
+    @Test
+    public void testAppExists() {
+        App app = new App();
+        assertNotNull(app);
     }
 
-    public static Test suite() {
-        return new TestSuite(AppTest.class);
+    @Test
+    public void testAddition() {
+        App app = new App();
+        assertEquals(5.0, app.add(2.0, 3.0), 0.001);
     }
 
-    // Test Hello World application
-    public void testApp() {
-        assertNotNull(obj);
-    }
-
-    // Test area of circle
-    public void testCircle() {
-        assertEquals(78.5, obj.circle(5), 0.001);
-    }
-
-    // Test area of square
-    public void testSquare() {
-        assertEquals(16.0, obj.square(4), 0.001);
+    @Test
+    public void testSubtraction() {
+        App app = new App();
+        assertEquals(2.0, app.subtract(5.0, 3.0), 0.001);
     }
 }
+```
