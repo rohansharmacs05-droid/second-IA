@@ -1,4 +1,4 @@
-```java
+
 package vvce.second_IA;
 
 import org.junit.jupiter.api.Test;
