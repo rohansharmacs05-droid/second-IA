@@ -7,7 +7,7 @@ pipeline {
     }
 
     environment {
-        IMAGE_NAME = 'pruthvirajg17/second-ia'
+        IMAGE_NAME = 'rohansharma05/second-ia'
         IMAGE_TAG = "${BUILD_NUMBER}"
     }
 
